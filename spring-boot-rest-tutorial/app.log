@@ -1,0 +1,914 @@
+nohup: ignoring input
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m---------------< [0;36mcom.example:spring-boot-rest-tutorial[0;1m >----------------[m
+[[1;34mINFO[m] [1mBuilding Spring Boot REST Tutorial 0.0.1-SNAPSHOT[m
+[[1;34mINFO[m]   from pom.xml
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m>>> [0;32mspring-boot:3.2.0:run[m [1m(default-cli)[0;1m > [0;1mtest-compile[m @ [36mspring-boot-rest-tutorial[0;1m >>>[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.3.1:resources[m [1m(default-resources)[m @ [36mspring-boot-rest-tutorial[0;1m ---[m
+[[1;34mINFO[m] Copying 1 resource from src/main/resources to target/classes
+[[1;34mINFO[m] Copying 0 resource from src/main/resources to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcompiler:3.11.0:compile[m [1m(default-compile)[m @ [36mspring-boot-rest-tutorial[0;1m ---[m
+[[1;34mINFO[m] Nothing to compile - all classes are up to date
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mresources:3.3.1:testResources[m [1m(default-testResources)[m @ [36mspring-boot-rest-tutorial[0;1m ---[m
+[[1;34mINFO[m] skip non existing resourceDirectory /home/jero98772/spring-boot-rest-tutorial/src/test/resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mcompiler:3.11.0:testCompile[m [1m(default-testCompile)[m @ [36mspring-boot-rest-tutorial[0;1m ---[m
+[[1;34mINFO[m] Nothing to compile - all classes are up to date
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m<<< [0;32mspring-boot:3.2.0:run[m [1m(default-cli)[0;1m < [0;1mtest-compile[m @ [36mspring-boot-rest-tutorial[0;1m <<<[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mspring-boot:3.2.0:run[m [1m(default-cli)[m @ [36mspring-boot-rest-tutorial[0;1m ---[m
+[[1;34mINFO[m] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.0)
+
+2025-09-24T14:27:19.041-05:00  INFO 45798 --- [           main] c.example.tutorial.TutorialApplication   : Starting TutorialApplication using Java 17.0.16 with PID 45798 (/home/jero98772/spring-boot-rest-tutorial/target/classes started by jero98772 in /home/jero98772/spring-boot-rest-tutorial)
+2025-09-24T14:27:19.043-05:00 DEBUG 45798 --- [           main] c.example.tutorial.TutorialApplication   : Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-09-24T14:27:19.043-05:00  INFO 45798 --- [           main] c.example.tutorial.TutorialApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-09-24T14:27:19.590-05:00  INFO 45798 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-24T14:27:19.629-05:00  INFO 45798 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 33 ms. Found 1 JPA repository interface.
+2025-09-24T14:27:19.986-05:00  INFO 45798 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-09-24T14:27:19.994-05:00  INFO 45798 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-24T14:27:19.995-05:00  INFO 45798 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-09-24T14:27:20.054-05:00  INFO 45798 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring embedded WebApplicationContext
+2025-09-24T14:27:20.056-05:00  INFO 45798 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 976 ms
+2025-09-24T14:27:20.079-05:00  INFO 45798 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-24T14:27:20.215-05:00  INFO 45798 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:tutorial user=SA
+2025-09-24T14:27:20.216-05:00  INFO 45798 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-24T14:27:20.224-05:00  INFO 45798 --- [           main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:tutorial'
+2025-09-24T14:27:20.301-05:00  INFO 45798 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-24T14:27:20.335-05:00  INFO 45798 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-09-24T14:27:20.358-05:00  INFO 45798 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-24T14:27:20.521-05:00  INFO 45798 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-24T14:27:20.552-05:00  WARN 45798 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-24T14:27:21.079-05:00  INFO 45798 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-24T14:27:21.089-05:00 DEBUG 45798 --- [           main] org.hibernate.SQL                        : 
+    drop table if exists products cascade 
+Hibernate: 
+    drop table if exists products cascade 
+2025-09-24T14:27:21.095-05:00 DEBUG 45798 --- [           main] org.hibernate.SQL                        : 
+    create table products (
+        price numeric(19,2) not null,
+        stock integer not null,
+        created_at timestamp(6) not null,
+        id bigint generated by default as identity,
+        updated_at timestamp(6),
+        name varchar(100) not null,
+        description varchar(500),
+        primary key (id)
+    )
+Hibernate: 
+    create table products (
+        price numeric(19,2) not null,
+        stock integer not null,
+        created_at timestamp(6) not null,
+        id bigint generated by default as identity,
+        updated_at timestamp(6),
+        name varchar(100) not null,
+        description varchar(500),
+        primary key (id)
+    )
+2025-09-24T14:27:21.102-05:00  INFO 45798 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-24T14:27:21.331-05:00  INFO 45798 --- [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-09-24T14:27:21.700-05:00  WARN 45798 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-24T14:27:21.776-05:00 DEBUG 45798 --- [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : 17 mappings in 'requestMappingHandlerMapping'
+2025-09-24T14:27:21.840-05:00 DEBUG 45798 --- [           main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**, /swagger-ui*/*swagger-initializer.js, /swagger-ui*/**] in 'resourceHandlerMapping'
+2025-09-24T14:27:21.864-05:00 DEBUG 45798 --- [           main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2025-09-24T14:27:21.887-05:00 DEBUG 45798 --- [           main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 2 @ExceptionHandler, 1 ResponseBodyAdvice
+2025-09-24T14:27:22.010-05:00  INFO 45798 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/api'
+2025-09-24T14:27:22.019-05:00  INFO 45798 --- [           main] c.example.tutorial.TutorialApplication   : Started TutorialApplication in 3.265 seconds (process running for 3.474)
+2025-09-24T14:27:22.020-05:00  INFO 45798 --- [           main] c.e.tutorial.config.DataInitializer      : Inicializando datos de prueba...
+2025-09-24T14:27:22.073-05:00 DEBUG 45798 --- [           main] org.hibernate.SQL                        : 
+    select
+        count(*) 
+    from
+        products p1_0
+Hibernate: 
+    select
+        count(*) 
+    from
+        products p1_0
+2025-09-24T14:27:22.124-05:00 DEBUG 45798 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        products
+        (created_at, description, name, price, stock, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        products
+        (created_at, description, name, price, stock, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+2025-09-24T14:27:22.136-05:00 DEBUG 45798 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        products
+        (created_at, description, name, price, stock, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        products
+        (created_at, description, name, price, stock, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+2025-09-24T14:27:22.137-05:00 DEBUG 45798 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        products
+        (created_at, description, name, price, stock, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        products
+        (created_at, description, name, price, stock, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+2025-09-24T14:27:22.139-05:00 DEBUG 45798 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        products
+        (created_at, description, name, price, stock, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        products
+        (created_at, description, name, price, stock, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+2025-09-24T14:27:22.140-05:00 DEBUG 45798 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        products
+        (created_at, description, name, price, stock, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        products
+        (created_at, description, name, price, stock, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+2025-09-24T14:27:22.141-05:00 DEBUG 45798 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        products
+        (created_at, description, name, price, stock, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        products
+        (created_at, description, name, price, stock, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+2025-09-24T14:27:22.142-05:00 DEBUG 45798 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        products
+        (created_at, description, name, price, stock, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        products
+        (created_at, description, name, price, stock, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+2025-09-24T14:27:22.144-05:00 DEBUG 45798 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        products
+        (created_at, description, name, price, stock, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        products
+        (created_at, description, name, price, stock, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+2025-09-24T14:27:22.145-05:00 DEBUG 45798 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        products
+        (created_at, description, name, price, stock, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        products
+        (created_at, description, name, price, stock, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+2025-09-24T14:27:22.146-05:00 DEBUG 45798 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        products
+        (created_at, description, name, price, stock, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        products
+        (created_at, description, name, price, stock, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+2025-09-24T14:27:22.148-05:00 DEBUG 45798 --- [           main] org.hibernate.SQL                        : 
+    select
+        count(*) 
+    from
+        products p1_0
+Hibernate: 
+    select
+        count(*) 
+    from
+        products p1_0
+2025-09-24T14:27:22.149-05:00 DEBUG 45798 --- [           main] c.e.tutorial.config.DataInitializer      : Insertados 10 productos de prueba
+2025-09-24T14:27:22.149-05:00  INFO 45798 --- [           main] c.e.tutorial.config.DataInitializer      : Datos de prueba insertados exitosamente
+2025-09-24T14:28:15.451-05:00  INFO 45798 --- [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-24T14:28:15.451-05:00  INFO 45798 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-24T14:28:15.451-05:00 DEBUG 45798 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2025-09-24T14:28:15.452-05:00 DEBUG 45798 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2025-09-24T14:28:15.452-05:00 DEBUG 45798 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected FixedThemeResolver
+2025-09-24T14:28:15.453-05:00 DEBUG 45798 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@1444e35f
+2025-09-24T14:28:15.453-05:00 DEBUG 45798 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@730611a0
+2025-09-24T14:28:15.453-05:00 DEBUG 45798 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2025-09-24T14:28:15.453-05:00  INFO 45798 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-09-24T14:28:15.458-05:00 DEBUG 45798 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/api/actuator/health", parameters={}
+2025-09-24T14:28:15.464-05:00 DEBUG 45798 --- [nio-8080-exec-1] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2025-09-24T14:28:15.470-05:00 DEBUG 45798 --- [nio-8080-exec-1] o.s.w.s.r.ResourceHttpRequestHandler     : Resource not found
+2025-09-24T14:28:15.473-05:00 DEBUG 45798 --- [nio-8080-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Using @ExceptionHandler com.example.tutorial.exception.GlobalExceptionHandler#handleGenericException(Exception, HttpServletRequest)
+2025-09-24T14:28:15.473-05:00 ERROR 45798 --- [nio-8080-exec-1] c.e.t.exception.GlobalExceptionHandler   : Error interno del servidor: No static resource actuator/health.
+
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource actuator/health.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585) ~[spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52) ~[spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903) ~[spring-webmvc-6.1.1.jar:6.1.1]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564) ~[tomcat-embed-core-10.1.16.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.1.1.jar:6.1.1]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.16.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.1.jar:6.1.1]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.1.jar:6.1.1]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.1.1.jar:6.1.1]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+
+2025-09-24T14:28:15.509-05:00 DEBUG 45798 --- [nio-8080-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-09-24T14:28:15.510-05:00 DEBUG 45798 --- [nio-8080-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.example.tutorial.dto.ErrorResponse@30431004]
+2025-09-24T14:28:15.521-05:00 DEBUG 45798 --- [nio-8080-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource actuator/health.]
+2025-09-24T14:28:15.522-05:00 DEBUG 45798 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 500 INTERNAL_SERVER_ERROR
+2025-09-24T14:29:31.095-05:00 DEBUG 45798 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/api/v1/products", parameters={}
+2025-09-24T14:29:31.096-05:00 DEBUG 45798 --- [nio-8080-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.tutorial.controller.ProductController#getAllProducts(Integer, Integer, String)
+2025-09-24T14:29:31.107-05:00  INFO 45798 --- [nio-8080-exec-2] c.e.t.controller.ProductController       : Petición para obtener todos los productos (sin paginación)
+2025-09-24T14:29:31.108-05:00 DEBUG 45798 --- [nio-8080-exec-2] c.e.tutorial.service.ProductServiceImpl  : Obteniendo todos los productos
+2025-09-24T14:29:31.122-05:00 DEBUG 45798 --- [nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        p1_0.id,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0
+2025-09-24T14:29:31.130-05:00 DEBUG 45798 --- [nio-8080-exec-2] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-09-24T14:29:31.130-05:00 DEBUG 45798 --- [nio-8080-exec-2] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [[com.example.tutorial.dto.ProductResponse@1c5f42d2, com.example.tutorial.dto.ProductResponse@46ed27a (truncated)...]
+2025-09-24T14:29:31.141-05:00 DEBUG 45798 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2025-09-24T14:29:37.307-05:00 DEBUG 45798 --- [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : GET "/api/v1/products/1", parameters={}
+2025-09-24T14:29:37.308-05:00 DEBUG 45798 --- [nio-8080-exec-3] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.tutorial.controller.ProductController#getProductById(Long)
+2025-09-24T14:29:37.309-05:00  INFO 45798 --- [nio-8080-exec-3] c.e.t.controller.ProductController       : Petición para obtener producto con ID: 1
+2025-09-24T14:29:37.310-05:00 DEBUG 45798 --- [nio-8080-exec-3] c.e.tutorial.service.ProductServiceImpl  : Buscando producto con ID: 1
+2025-09-24T14:29:37.318-05:00 DEBUG 45798 --- [nio-8080-exec-3] org.hibernate.SQL                        : 
+    select
+        p1_0.id,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0 
+    where
+        p1_0.id=?
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0 
+    where
+        p1_0.id=?
+2025-09-24T14:29:37.321-05:00 DEBUG 45798 --- [nio-8080-exec-3] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-09-24T14:29:37.322-05:00 DEBUG 45798 --- [nio-8080-exec-3] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.example.tutorial.dto.ProductResponse@f76773f]
+2025-09-24T14:29:37.322-05:00 DEBUG 45798 --- [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2025-09-24T14:29:42.655-05:00 DEBUG 45798 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : GET "/api/v1/products?page=0&size=3&sort=price,desc", parameters={masked}
+2025-09-24T14:29:42.655-05:00 DEBUG 45798 --- [nio-8080-exec-4] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.tutorial.controller.ProductController#getAllProducts(Integer, Integer, String)
+2025-09-24T14:29:42.661-05:00  INFO 45798 --- [nio-8080-exec-4] c.e.t.controller.ProductController       : Petición para obtener productos paginados: página=0, tamaño=3, orden=price,desc
+2025-09-24T14:29:42.662-05:00 DEBUG 45798 --- [nio-8080-exec-4] c.e.tutorial.service.ProductServiceImpl  : Obteniendo productos paginados: página 0, tamaño 3
+2025-09-24T14:29:42.673-05:00 DEBUG 45798 --- [nio-8080-exec-4] org.hibernate.SQL                        : 
+    select
+        p1_0.id,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0 
+    order by
+        p1_0.price desc 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0 
+    order by
+        p1_0.price desc 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-09-24T14:29:42.678-05:00 DEBUG 45798 --- [nio-8080-exec-4] org.hibernate.SQL                        : 
+    select
+        count(p1_0.id) 
+    from
+        products p1_0
+Hibernate: 
+    select
+        count(p1_0.id) 
+    from
+        products p1_0
+2025-09-24T14:29:42.682-05:00 DEBUG 45798 --- [nio-8080-exec-4] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-09-24T14:29:42.682-05:00 DEBUG 45798 --- [nio-8080-exec-4] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.example.tutorial.dto.PagedResponse@2d835260]
+2025-09-24T14:29:42.686-05:00 DEBUG 45798 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2025-09-24T14:29:49.198-05:00 DEBUG 45798 --- [nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : POST "/api/v1/products", parameters={}
+2025-09-24T14:29:49.199-05:00 DEBUG 45798 --- [nio-8080-exec-6] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.tutorial.controller.ProductController#createProduct(ProductRequest)
+2025-09-24T14:29:49.234-05:00 DEBUG 45798 --- [nio-8080-exec-6] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [ProductRequest{name='Test Laptop', description='A test laptop for demonstration', price=999.99, stoc (truncated)...]
+2025-09-24T14:29:49.264-05:00  INFO 45798 --- [nio-8080-exec-6] c.e.t.controller.ProductController       : Petición para crear nuevo producto: Test Laptop
+2025-09-24T14:29:49.264-05:00 DEBUG 45798 --- [nio-8080-exec-6] c.e.tutorial.service.ProductServiceImpl  : Creando nuevo producto: Test Laptop
+2025-09-24T14:29:49.276-05:00 DEBUG 45798 --- [nio-8080-exec-6] org.hibernate.SQL                        : 
+    select
+        p1_0.id 
+    from
+        products p1_0 
+    where
+        upper(p1_0.name)=upper(?) 
+    fetch
+        first ? rows only
+Hibernate: 
+    select
+        p1_0.id 
+    from
+        products p1_0 
+    where
+        upper(p1_0.name)=upper(?) 
+    fetch
+        first ? rows only
+2025-09-24T14:29:49.278-05:00 DEBUG 45798 --- [nio-8080-exec-6] org.hibernate.SQL                        : 
+    insert 
+    into
+        products
+        (created_at, description, name, price, stock, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        products
+        (created_at, description, name, price, stock, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+2025-09-24T14:29:49.278-05:00  INFO 45798 --- [nio-8080-exec-6] c.e.tutorial.service.ProductServiceImpl  : Producto creado exitosamente con ID: 11
+2025-09-24T14:29:49.279-05:00 DEBUG 45798 --- [nio-8080-exec-6] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-09-24T14:29:49.279-05:00 DEBUG 45798 --- [nio-8080-exec-6] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.example.tutorial.dto.ProductResponse@6f7ece53]
+2025-09-24T14:29:49.280-05:00 DEBUG 45798 --- [nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 201 CREATED
+2025-09-24T14:29:56.191-05:00 DEBUG 45798 --- [nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : GET "/api/v1/products/search?name=phone", parameters={masked}
+2025-09-24T14:29:56.192-05:00 DEBUG 45798 --- [nio-8080-exec-7] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.tutorial.controller.ProductController#searchProducts(String)
+2025-09-24T14:29:56.195-05:00  INFO 45798 --- [nio-8080-exec-7] c.e.t.controller.ProductController       : Petición para buscar productos por nombre: phone
+2025-09-24T14:29:56.195-05:00 DEBUG 45798 --- [nio-8080-exec-7] c.e.tutorial.service.ProductServiceImpl  : Buscando productos por nombre: phone
+2025-09-24T14:29:56.198-05:00 DEBUG 45798 --- [nio-8080-exec-7] org.hibernate.SQL                        : 
+    select
+        p1_0.id,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0 
+    where
+        upper(p1_0.name) like upper(?) escape '\'
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0 
+    where
+        upper(p1_0.name) like upper(?) escape '\'
+2025-09-24T14:29:56.201-05:00 DEBUG 45798 --- [nio-8080-exec-7] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-09-24T14:29:56.201-05:00 DEBUG 45798 --- [nio-8080-exec-7] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [[com.example.tutorial.dto.ProductResponse@7747ff0d]]
+2025-09-24T14:29:56.203-05:00 DEBUG 45798 --- [nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2025-09-24T14:30:02.353-05:00 DEBUG 45798 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : GET "/api/v1/products/low-stock", parameters={}
+2025-09-24T14:30:02.354-05:00 DEBUG 45798 --- [nio-8080-exec-9] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.tutorial.controller.ProductController#getLowStockProducts()
+2025-09-24T14:30:02.354-05:00  INFO 45798 --- [nio-8080-exec-9] c.e.t.controller.ProductController       : Petición para obtener productos con stock bajo
+2025-09-24T14:30:02.354-05:00 DEBUG 45798 --- [nio-8080-exec-9] c.e.tutorial.service.ProductServiceImpl  : Obteniendo productos con stock bajo
+2025-09-24T14:30:02.373-05:00 DEBUG 45798 --- [nio-8080-exec-9] org.hibernate.SQL                        : 
+    SELECT
+        * 
+    FROM
+        products 
+    WHERE
+        stock < 10
+Hibernate: 
+    SELECT
+        * 
+    FROM
+        products 
+    WHERE
+        stock < 10
+2025-09-24T14:30:02.381-05:00 DEBUG 45798 --- [nio-8080-exec-9] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-09-24T14:30:02.381-05:00 DEBUG 45798 --- [nio-8080-exec-9] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [[com.example.tutorial.dto.ProductResponse@4ee258f6, com.example.tutorial.dto.ProductResponse@2c0c32b (truncated)...]
+2025-09-24T14:30:02.382-05:00 DEBUG 45798 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2025-09-24T14:30:08.823-05:00 DEBUG 45798 --- [io-8080-exec-10] o.s.web.servlet.DispatcherServlet        : POST "/api/v1/products", parameters={}
+2025-09-24T14:30:08.824-05:00 DEBUG 45798 --- [io-8080-exec-10] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.tutorial.controller.ProductController#createProduct(ProductRequest)
+2025-09-24T14:30:08.825-05:00 DEBUG 45798 --- [io-8080-exec-10] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [ProductRequest{name='', description='Invalid product', price=-100, stock=-5}]
+2025-09-24T14:30:08.830-05:00 DEBUG 45798 --- [io-8080-exec-10] .m.m.a.ExceptionHandlerExceptionResolver : Using @ExceptionHandler com.example.tutorial.exception.GlobalExceptionHandler#handleValidationErrors(MethodArgumentNotValidException, HttpServletRequest)
+2025-09-24T14:30:08.830-05:00  WARN 45798 --- [io-8080-exec-10] c.e.t.exception.GlobalExceptionHandler   : Errores de validación en la petición: /api/v1/products
+2025-09-24T14:30:08.831-05:00 DEBUG 45798 --- [io-8080-exec-10] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-09-24T14:30:08.831-05:00 DEBUG 45798 --- [io-8080-exec-10] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.example.tutorial.dto.ErrorResponse@4861059a]
+2025-09-24T14:30:08.833-05:00 DEBUG 45798 --- [io-8080-exec-10] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.example.tutorial.dto.ProductResponse> com.example.tutorial.controller.ProductController.createProduct(com.example.tutorial.dto.ProductRequest) with 4 errors: [Field error in object 'productRequest' on field 'price': rejected value [-100]; codes [DecimalMin.productRequest.price,DecimalMin.price,DecimalMin.java.math.BigDecimal,DecimalMin]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [productRequest.price,price]; arguments []; default message [price],true,0.01]; default message [El precio debe ser mayor a 0]] [Field error in object 'productRequest' on field 'name': rejected value []; codes [NotBlank.productRequest.name,NotBlank.name,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [productRequest.name,name]; arguments []; default message [name]]; default message [El nombre es obligatorio]] [Field error in object 'productRequest' on field 'name': rejected value []; codes [Size.productRequest.name,Size.name,Size.java.lang.String,Size]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [productRequest.name,name]; arguments []; default message [name],100,2]; default message [El nombre debe tener entre 2 y 100 caracteres]] [Field error in object 'productRequest' on field 'stock': rejected value [-5]; codes [Min.productRequest.stock,Min.stock,Min.java.lang.Integer,Min]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [productRequest.stock,stock]; arguments []; default message [stock],0]; default message [El stock no puede ser negativo]] ]
+2025-09-24T14:30:08.834-05:00 DEBUG 45798 --- [io-8080-exec-10] o.s.web.servlet.DispatcherServlet        : Completed 400 BAD_REQUEST
+2025-09-24T14:30:15.125-05:00 DEBUG 45798 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/api/v1/products/999", parameters={}
+2025-09-24T14:30:15.126-05:00 DEBUG 45798 --- [nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.tutorial.controller.ProductController#getProductById(Long)
+2025-09-24T14:30:15.126-05:00  INFO 45798 --- [nio-8080-exec-1] c.e.t.controller.ProductController       : Petición para obtener producto con ID: 999
+2025-09-24T14:30:15.126-05:00 DEBUG 45798 --- [nio-8080-exec-1] c.e.tutorial.service.ProductServiceImpl  : Buscando producto con ID: 999
+2025-09-24T14:30:15.127-05:00 DEBUG 45798 --- [nio-8080-exec-1] org.hibernate.SQL                        : 
+    select
+        p1_0.id,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0 
+    where
+        p1_0.id=?
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0 
+    where
+        p1_0.id=?
+2025-09-24T14:30:15.127-05:00 DEBUG 45798 --- [nio-8080-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-09-24T14:30:15.127-05:00 DEBUG 45798 --- [nio-8080-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Nothing to write: null body
+2025-09-24T14:30:15.128-05:00 DEBUG 45798 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 404 NOT_FOUND
+2025-09-24T14:30:43.052-05:00 DEBUG 45798 --- [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : GET "/api/v1/products", parameters={}
+2025-09-24T14:30:43.052-05:00 DEBUG 45798 --- [nio-8080-exec-3] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.tutorial.controller.ProductController#getAllProducts(Integer, Integer, String)
+2025-09-24T14:30:43.053-05:00  INFO 45798 --- [nio-8080-exec-3] c.e.t.controller.ProductController       : Petición para obtener todos los productos (sin paginación)
+2025-09-24T14:30:43.053-05:00 DEBUG 45798 --- [nio-8080-exec-3] c.e.tutorial.service.ProductServiceImpl  : Obteniendo todos los productos
+2025-09-24T14:30:43.054-05:00 DEBUG 45798 --- [nio-8080-exec-3] org.hibernate.SQL                        : 
+    select
+        p1_0.id,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0
+2025-09-24T14:30:43.057-05:00 DEBUG 45798 --- [nio-8080-exec-3] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-09-24T14:30:43.057-05:00 DEBUG 45798 --- [nio-8080-exec-3] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [[com.example.tutorial.dto.ProductResponse@1b71ef0c, com.example.tutorial.dto.ProductResponse@1ab22d8 (truncated)...]
+2025-09-24T14:30:43.058-05:00 DEBUG 45798 --- [nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2025-09-24T14:30:43.069-05:00 DEBUG 45798 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : GET "/api/v1/products/1", parameters={}
+2025-09-24T14:30:43.070-05:00 DEBUG 45798 --- [nio-8080-exec-4] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.tutorial.controller.ProductController#getProductById(Long)
+2025-09-24T14:30:43.070-05:00  INFO 45798 --- [nio-8080-exec-4] c.e.t.controller.ProductController       : Petición para obtener producto con ID: 1
+2025-09-24T14:30:43.070-05:00 DEBUG 45798 --- [nio-8080-exec-4] c.e.tutorial.service.ProductServiceImpl  : Buscando producto con ID: 1
+2025-09-24T14:30:43.071-05:00 DEBUG 45798 --- [nio-8080-exec-4] org.hibernate.SQL                        : 
+    select
+        p1_0.id,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0 
+    where
+        p1_0.id=?
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0 
+    where
+        p1_0.id=?
+2025-09-24T14:30:43.072-05:00 DEBUG 45798 --- [nio-8080-exec-4] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-09-24T14:30:43.072-05:00 DEBUG 45798 --- [nio-8080-exec-4] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.example.tutorial.dto.ProductResponse@4c8183f5]
+2025-09-24T14:30:43.073-05:00 DEBUG 45798 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2025-09-24T14:30:43.083-05:00 DEBUG 45798 --- [nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : GET "/api/v1/products/search?name=phone", parameters={masked}
+2025-09-24T14:30:43.083-05:00 DEBUG 45798 --- [nio-8080-exec-6] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.tutorial.controller.ProductController#searchProducts(String)
+2025-09-24T14:30:43.083-05:00  INFO 45798 --- [nio-8080-exec-6] c.e.t.controller.ProductController       : Petición para buscar productos por nombre: phone
+2025-09-24T14:30:43.083-05:00 DEBUG 45798 --- [nio-8080-exec-6] c.e.tutorial.service.ProductServiceImpl  : Buscando productos por nombre: phone
+2025-09-24T14:30:43.085-05:00 DEBUG 45798 --- [nio-8080-exec-6] org.hibernate.SQL                        : 
+    select
+        p1_0.id,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0 
+    where
+        upper(p1_0.name) like upper(?) escape '\'
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0 
+    where
+        upper(p1_0.name) like upper(?) escape '\'
+2025-09-24T14:30:43.086-05:00 DEBUG 45798 --- [nio-8080-exec-6] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-09-24T14:30:43.086-05:00 DEBUG 45798 --- [nio-8080-exec-6] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [[com.example.tutorial.dto.ProductResponse@328122cb]]
+2025-09-24T14:30:43.087-05:00 DEBUG 45798 --- [nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2025-09-24T14:30:43.095-05:00 DEBUG 45798 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/api/v1/products?page=0&size=3&sort=price,desc", parameters={masked}
+2025-09-24T14:30:43.095-05:00 DEBUG 45798 --- [nio-8080-exec-8] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.tutorial.controller.ProductController#getAllProducts(Integer, Integer, String)
+2025-09-24T14:30:43.096-05:00  INFO 45798 --- [nio-8080-exec-8] c.e.t.controller.ProductController       : Petición para obtener productos paginados: página=0, tamaño=3, orden=price,desc
+2025-09-24T14:30:43.096-05:00 DEBUG 45798 --- [nio-8080-exec-8] c.e.tutorial.service.ProductServiceImpl  : Obteniendo productos paginados: página 0, tamaño 3
+2025-09-24T14:30:43.097-05:00 DEBUG 45798 --- [nio-8080-exec-8] org.hibernate.SQL                        : 
+    select
+        p1_0.id,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0 
+    order by
+        p1_0.price desc 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0 
+    order by
+        p1_0.price desc 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2025-09-24T14:30:43.100-05:00 DEBUG 45798 --- [nio-8080-exec-8] org.hibernate.SQL                        : 
+    select
+        count(p1_0.id) 
+    from
+        products p1_0
+Hibernate: 
+    select
+        count(p1_0.id) 
+    from
+        products p1_0
+2025-09-24T14:30:43.101-05:00 DEBUG 45798 --- [nio-8080-exec-8] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-09-24T14:30:43.101-05:00 DEBUG 45798 --- [nio-8080-exec-8] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.example.tutorial.dto.PagedResponse@4125f8fa]
+2025-09-24T14:30:43.101-05:00 DEBUG 45798 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2025-09-24T14:30:43.112-05:00 DEBUG 45798 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : GET "/api/v1/products/low-stock", parameters={}
+2025-09-24T14:30:43.113-05:00 DEBUG 45798 --- [nio-8080-exec-9] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.tutorial.controller.ProductController#getLowStockProducts()
+2025-09-24T14:30:43.113-05:00  INFO 45798 --- [nio-8080-exec-9] c.e.t.controller.ProductController       : Petición para obtener productos con stock bajo
+2025-09-24T14:30:43.113-05:00 DEBUG 45798 --- [nio-8080-exec-9] c.e.tutorial.service.ProductServiceImpl  : Obteniendo productos con stock bajo
+2025-09-24T14:30:43.114-05:00 DEBUG 45798 --- [nio-8080-exec-9] org.hibernate.SQL                        : 
+    SELECT
+        * 
+    FROM
+        products 
+    WHERE
+        stock < 10
+Hibernate: 
+    SELECT
+        * 
+    FROM
+        products 
+    WHERE
+        stock < 10
+2025-09-24T14:30:43.116-05:00 DEBUG 45798 --- [nio-8080-exec-9] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-09-24T14:30:43.116-05:00 DEBUG 45798 --- [nio-8080-exec-9] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [[com.example.tutorial.dto.ProductResponse@1f04bb, com.example.tutorial.dto.ProductResponse@7e0fcf6c, (truncated)...]
+2025-09-24T14:30:43.118-05:00 DEBUG 45798 --- [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2025-09-24T14:30:43.128-05:00 DEBUG 45798 --- [io-8080-exec-10] o.s.web.servlet.DispatcherServlet        : POST "/api/v1/products", parameters={}
+2025-09-24T14:30:43.128-05:00 DEBUG 45798 --- [io-8080-exec-10] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.tutorial.controller.ProductController#createProduct(ProductRequest)
+2025-09-24T14:30:43.129-05:00 DEBUG 45798 --- [io-8080-exec-10] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [ProductRequest{name='Quick Test Product', description='Product created by quick test script', price= (truncated)...]
+2025-09-24T14:30:43.129-05:00  INFO 45798 --- [io-8080-exec-10] c.e.t.controller.ProductController       : Petición para crear nuevo producto: Quick Test Product
+2025-09-24T14:30:43.130-05:00 DEBUG 45798 --- [io-8080-exec-10] c.e.tutorial.service.ProductServiceImpl  : Creando nuevo producto: Quick Test Product
+2025-09-24T14:30:43.131-05:00 DEBUG 45798 --- [io-8080-exec-10] org.hibernate.SQL                        : 
+    select
+        p1_0.id 
+    from
+        products p1_0 
+    where
+        upper(p1_0.name)=upper(?) 
+    fetch
+        first ? rows only
+Hibernate: 
+    select
+        p1_0.id 
+    from
+        products p1_0 
+    where
+        upper(p1_0.name)=upper(?) 
+    fetch
+        first ? rows only
+2025-09-24T14:30:43.132-05:00 DEBUG 45798 --- [io-8080-exec-10] org.hibernate.SQL                        : 
+    insert 
+    into
+        products
+        (created_at, description, name, price, stock, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        products
+        (created_at, description, name, price, stock, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+2025-09-24T14:30:43.134-05:00  INFO 45798 --- [io-8080-exec-10] c.e.tutorial.service.ProductServiceImpl  : Producto creado exitosamente con ID: 12
+2025-09-24T14:30:43.135-05:00 DEBUG 45798 --- [io-8080-exec-10] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-09-24T14:30:43.136-05:00 DEBUG 45798 --- [io-8080-exec-10] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.example.tutorial.dto.ProductResponse@46320e14]
+2025-09-24T14:30:43.136-05:00 DEBUG 45798 --- [io-8080-exec-10] o.s.web.servlet.DispatcherServlet        : Completed 201 CREATED
+2025-09-24T14:30:43.155-05:00 DEBUG 45798 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : PUT "/api/v1/products/12", parameters={}
+2025-09-24T14:30:43.155-05:00 DEBUG 45798 --- [nio-8080-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.tutorial.controller.ProductController#updateProduct(Long, ProductRequest)
+2025-09-24T14:30:43.156-05:00 DEBUG 45798 --- [nio-8080-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [ProductRequest{name='Quick Test Product - Updated', description='Updated by quick test script', pric (truncated)...]
+2025-09-24T14:30:43.156-05:00  INFO 45798 --- [nio-8080-exec-2] c.e.t.controller.ProductController       : Petición para actualizar producto con ID: 12
+2025-09-24T14:30:43.157-05:00 DEBUG 45798 --- [nio-8080-exec-2] c.e.tutorial.service.ProductServiceImpl  : Buscando producto con ID: 12
+2025-09-24T14:30:43.157-05:00 DEBUG 45798 --- [nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        p1_0.id,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0 
+    where
+        p1_0.id=?
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0 
+    where
+        p1_0.id=?
+2025-09-24T14:30:43.158-05:00 DEBUG 45798 --- [nio-8080-exec-2] c.e.tutorial.service.ProductServiceImpl  : Actualizando producto con ID: 12
+2025-09-24T14:30:43.160-05:00  INFO 45798 --- [nio-8080-exec-2] c.e.tutorial.service.ProductServiceImpl  : Producto actualizado exitosamente: 12
+2025-09-24T14:30:43.166-05:00 DEBUG 45798 --- [nio-8080-exec-2] org.hibernate.SQL                        : 
+    update
+        products 
+    set
+        created_at=?,
+        description=?,
+        name=?,
+        price=?,
+        stock=?,
+        updated_at=? 
+    where
+        id=?
+Hibernate: 
+    update
+        products 
+    set
+        created_at=?,
+        description=?,
+        name=?,
+        price=?,
+        stock=?,
+        updated_at=? 
+    where
+        id=?
+2025-09-24T14:30:43.169-05:00 DEBUG 45798 --- [nio-8080-exec-2] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-09-24T14:30:43.170-05:00 DEBUG 45798 --- [nio-8080-exec-2] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [com.example.tutorial.dto.ProductResponse@33afb5f3]
+2025-09-24T14:30:43.170-05:00 DEBUG 45798 --- [nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2025-09-24T14:30:43.178-05:00 DEBUG 45798 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : DELETE "/api/v1/products/12", parameters={}
+2025-09-24T14:30:43.178-05:00 DEBUG 45798 --- [nio-8080-exec-4] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.example.tutorial.controller.ProductController#deleteProduct(Long)
+2025-09-24T14:30:43.179-05:00  INFO 45798 --- [nio-8080-exec-4] c.e.t.controller.ProductController       : Petición para eliminar producto con ID: 12
+2025-09-24T14:30:43.179-05:00 DEBUG 45798 --- [nio-8080-exec-4] c.e.tutorial.service.ProductServiceImpl  : Eliminando producto con ID: 12
+2025-09-24T14:30:43.186-05:00 DEBUG 45798 --- [nio-8080-exec-4] org.hibernate.SQL                        : 
+    select
+        count(*) 
+    from
+        products p1_0 
+    where
+        p1_0.id=?
+Hibernate: 
+    select
+        count(*) 
+    from
+        products p1_0 
+    where
+        p1_0.id=?
+2025-09-24T14:30:43.189-05:00 DEBUG 45798 --- [nio-8080-exec-4] org.hibernate.SQL                        : 
+    select
+        p1_0.id,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0 
+    where
+        p1_0.id=?
+Hibernate: 
+    select
+        p1_0.id,
+        p1_0.created_at,
+        p1_0.description,
+        p1_0.name,
+        p1_0.price,
+        p1_0.stock,
+        p1_0.updated_at 
+    from
+        products p1_0 
+    where
+        p1_0.id=?
+2025-09-24T14:30:43.191-05:00  INFO 45798 --- [nio-8080-exec-4] c.e.tutorial.service.ProductServiceImpl  : Producto eliminado exitosamente: 12
+2025-09-24T14:30:43.192-05:00 DEBUG 45798 --- [nio-8080-exec-4] org.hibernate.SQL                        : 
+    delete 
+    from
+        products 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        products 
+    where
+        id=?
+2025-09-24T14:30:43.194-05:00 DEBUG 45798 --- [nio-8080-exec-4] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-09-24T14:30:43.194-05:00 DEBUG 45798 --- [nio-8080-exec-4] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Nothing to write: null body
+2025-09-24T14:30:43.194-05:00 DEBUG 45798 --- [nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 204 NO_CONTENT
+2025-09-24T14:30:49.895-05:00 DEBUG 45798 --- [nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : HEAD "/api/swagger-ui.html", parameters={}
+2025-09-24T14:30:49.896-05:00 DEBUG 45798 --- [nio-8080-exec-6] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.springdoc.webmvc.ui.SwaggerWelcomeWebMvc#redirectToUi(HttpServletRequest)
+2025-09-24T14:30:49.914-05:00 DEBUG 45798 --- [nio-8080-exec-6] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2025-09-24T14:30:49.914-05:00 DEBUG 45798 --- [nio-8080-exec-6] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Nothing to write: null body
+2025-09-24T14:30:49.914-05:00 DEBUG 45798 --- [nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 302 FOUND
+2025-09-24T14:30:55.563-05:00 DEBUG 45798 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/api/v3/api-docs", parameters={}
+2025-09-24T14:30:55.564-05:00 DEBUG 45798 --- [nio-8080-exec-8] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.springdoc.webmvc.api.OpenApiWebMvcResource#openapiJson(HttpServletRequest, String, Locale)
+2025-09-24T14:30:55.810-05:00  INFO 45798 --- [nio-8080-exec-8] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 244 ms
+2025-09-24T14:30:55.829-05:00 DEBUG 45798 --- [nio-8080-exec-8] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json]
+2025-09-24T14:30:55.831-05:00 DEBUG 45798 --- [nio-8080-exec-8] m.m.a.RequestResponseBodyMethodProcessor : Writing [{123, 34, 111, 112, 101, 110, 97, 112, 105, 34, 58, 34, 51, 46, 48, 46, 49, 34, 44, 34, 105, 110, 10 (truncated)...]
+2025-09-24T14:30:55.831-05:00 DEBUG 45798 --- [nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2025-09-24T14:31:30.477-05:00  INFO 45798 --- [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-24T14:31:30.478-05:00 DEBUG 45798 --- [ionShutdownHook] org.hibernate.SQL                        : 
+    drop table if exists products cascade 
+Hibernate: 
+    drop table if exists products cascade 
+2025-09-24T14:31:30.482-05:00  INFO 45798 --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-09-24T14:31:30.485-05:00  INFO 45798 --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

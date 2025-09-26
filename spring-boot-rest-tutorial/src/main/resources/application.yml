@@ -1,0 +1,53 @@
+# Configuración de la aplicación Spring Boot
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+
+# Configuración de la base de datos H2 (desarrollo)
+spring:
+  datasource:
+    url: jdbc:h2:mem:tutorial
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: password
+  
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+  
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+    database-platform: org.hibernate.dialect.H2Dialect
+
+# Configuración de logging
+logging:
+  level:
+    com.example.tutorial: DEBUG
+    org.springframework.web: DEBUG
+    org.hibernate.SQL: DEBUG
+
+# Configuración de OpenAPI/Swagger
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+  info:
+    title: Tutorial API REST con Spring Boot
+    description: API completa con todas las mejores prácticas
+    version: 1.0.0
+    contact:
+      name: Tu nombre
+      email: tu.email@example.com
+
+# Configuración de la aplicación
+app:
+  name: Tutorial Spring Boot REST API
+  version: 1.0.0
